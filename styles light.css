@@ -1,0 +1,3 @@
+.modeSwitcher{ width: 85px; position: fixed; bottom:0; left:0; margin:5px;}
+
+body{position: relative; display: flex;}

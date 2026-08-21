@@ -1,0 +1,35 @@
+.modeSwitcher {
+  width: 85px;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  margin: 5px;
+}
+.titleWithImg {
+  border: thick solid black;
+  display: grid;
+  grid-template-columns: 1fr 3fr;
+}
+body {
+  position: relative;
+  display: grid;
+  grid-template-rows: 1fr auto;
+}
+
+.titleWithImg img {
+  width: 250px;
+  position: relative;
+  left: 0;
+}
+
+.textDiv {
+  grid-column: 2/4;
+  grid-row: 1/2;
+  justify-items:center;
+  
+}
+
+
+#lower {
+  border: thick solid aquamarine;
+}
