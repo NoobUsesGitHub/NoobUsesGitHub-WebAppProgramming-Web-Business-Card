@@ -5,7 +5,7 @@
   left: 0;
   margin: 5px;
 }
-.titleWithImg {
+header {
   border: thick solid black;
   display: flex;
   justify-content: left;
@@ -16,7 +16,7 @@ body {
   flex-direction: column;
 }
 
-.titleWithImg img {
+header img {
   width: 250px;
   position: relative;
   left: 0;
@@ -29,6 +29,6 @@ body {
   position: fixed;
 }
 
-#lower {
+main{
   border: thick solid aquamarine;
 }

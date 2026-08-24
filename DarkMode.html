@@ -7,16 +7,166 @@
     <link rel="stylesheet" href="styles dark.css" />
   </head>
   <body>
-    <div class="titleWithImg">
-      <img src="profileImage.jpg" title="not me but yeah" />
-        <div class="textDiv">
-            <h1>Oz Ben Moshe</h1>
-            <h2>Full Stack Developer-Student</h2>
+    <div class="sidebar">
+        <img src="profileImage.jpg" title="not me but yeah" />
+      <div class="textDiv">
+        <h1>Oz Ben Moshe</h1>
+        <h2>Full Stack Developer-Student</h2>
+      </div>
+      
+
+
+    </div>
+    <header>
+      
+    </header>
+
+    <main>
+      <div>
+        <h3>About Me</h3>
+        <article>
+          Hi, I'm a Full Stack Development student with a strong passion for
+          bridging the gap between complex backend systems and elegant,
+          user-friendly interfaces. My background involves blending logical
+          problem-solving with creative design, and my main areas of interest
+          include digital accessibility, responsive web design, and modern
+          front-end frameworks. Over the past year, I’ve gained hands-on
+          experience through various academic and collaborative projects. Most
+          recently, I developed 'EcoMarket'—a fully responsive, full-stack
+          e-commerce platform—and designed the UI for 'TaskFlow,' a lightweight
+          productivity app. When I'm not coding or pushing pixels, you can
+          usually find me brewing overly complicated specialty coffee, reading
+          sci-fi novels, or practicing street photography.
+        </article>
+        <h3>Projects</h3>
+        <div class="projects" id=1>
+          <img src="proj1.jpg" title="PeakLog" />
+          <h4>PeakLog – Bouldering & Route Tracker App</h4>
+          <article>
+            <p>
+              <strong>What it is:</strong> A mobile-first web app designed for
+              indoor climbers to log completed routes, track grading progress
+              over time, and view heatmaps of their most frequent wall styles.
+            </p>
+            <p>
+              <strong>Tech Stack:</strong> React, Node.js, Express,
+              PostgreSQL, Tailwind CSS, Framer Motion.
+            </p>
+            <p><strong>UI/UX Highlights:</strong></p>
+            <ul>
+              <li>
+                Interactive canvas allowing users to tap holds on virtual
+                climbing walls.
+              </li>
+              <li>
+                Micro-animations for logging "sends" and achieving personal
+                milestones.
+              </li>
+              <li>
+                High-contrast dark mode designed for easy viewing under gym
+                lighting.
+              </li>
+            </ul>
+          </article>
         </div>
-    </div>
-    <div id=lower>
-        <h4>ddddd</h4>
-    </div>
+
+        <div class="projects" id=2>
+          <img src="proj2.jpg" title="AtmoCast" />
+          <h4>AtmoCast – Real-Time Atmospheric Weather Dashboard</h4>
+          <article>
+            <p>
+              <strong>What it is:</strong> A minimalist weather dashboard
+              integrating multiple weather APIs to visualize micro-climates,
+              UV indexes, and hourly forecasts with fluid visual feedback.
+            </p>
+            <p>
+              <strong>Tech Stack:</strong> Vue.js, Pinia, OpenWeatherMap API,
+              Tailwind CSS, Chart.js.
+            </p>
+            <p><strong>UI/UX Highlights:</strong></p>
+            <ul>
+              <li>
+                Dynamic background themes that morph seamlessly based on
+                real-time local conditions (sun, rain, fog).
+              </li>
+              <li>Smooth, draggable card layouts and responsive metric widgets.</li>
+              <li>Fast load times optimized with client-side caching.</li>
+            </ul>
+          </article>
+        </div>
+
+
+        <div class="projects" id=3>
+          <img src="proj3.jpg" title="TrailPulse" />
+          <h4>TrailPulse – Community Hiking Route Explorer</h4>
+          <article>
+            <p>
+              <strong>What it is:</strong> A full-stack platform where outdoor
+              enthusiasts share trail difficulty ratings, real-time weather
+              advisories, and elevation profiles.
+            </p>
+            <p>
+              <strong>Tech Stack:</strong> Next.js, TypeScript, MongoDB,
+              Leaflet.js (Mapbox), CSS Modules.
+            </p>
+            <p><strong>UI/UX Highlights:</strong></p>
+            <ul>
+              <li>
+                Custom interactive map pins with quick-preview cards on hover.
+              </li>
+              <li>
+                Dynamic elevation profile charts that sync with the map
+                cursor location.
+              </li>
+              <li>
+                Mobile-optimized offline mode for viewing saved trail
+                summaries.
+              </li>
+            </ul>
+          </article>
+        </div>
+
+
+        <div class="projects" id=4>
+          <img src="proj4.jpg" title="FretCraft" />
+          <h4>FretCraft – Interactive Chord & Tab Visualizer</h4>
+          <article>
+            <p>
+              <strong>What it is:</strong> A web-based utility for guitarists
+              to practice scales, build chord progressions, and hear
+              real-time audio playback using the Web Audio API.
+            </p>
+            <p>
+              <strong>Tech Stack:</strong> Vue 3, Vite, Web Audio API,
+              SVG/Canvas rendering, Express.
+            </p>
+            <p><strong>UI/UX Highlights:</strong></p>
+            <ul>
+              <li>
+                Animated fretboard with interactive markers that light up to
+                show scale shapes.
+              </li>
+              <li>
+                Clean, distraction-free playback controls with responsive
+                metronome visualizer.
+              </li>
+              <li>
+                Custom light/dark themes tailored for stage or bedroom
+                practice.
+              </li>
+            </ul>
+          </article>
+        </div>
+
+
+
+
+
+
+
+
+      </div>
+    </main>
 
     <a href="LightMode.html" title="Light Mode">
       <img class="modeSwitcher" src="sun.png" />
