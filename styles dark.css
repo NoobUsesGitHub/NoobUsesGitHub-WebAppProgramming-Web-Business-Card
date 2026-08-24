@@ -1,34 +1,82 @@
 .modeSwitcher {
   width: 85px;
   position: fixed;
-  bottom: 0;
-  left: 0;
+  top: 0;
+  right: 0;
   margin: 5px;
 }
-header {
-  border: thick solid black;
-  display: flex;
-  justify-content: left;
+html{
+    background-color: aqua;
 }
-
 body {
   display: flex;
-  flex-direction: column;
+  flex-direction: row;
+  font-family: sans-serif;
+  border-radius: 2px solid black;
+  box-shadow: 5px;
+  max-width: 100px;
 }
 
-header img {
+.sidebar {
+  display: flex;
+  border: 10px soild black;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+main {
+  border: 2px solid black;
+}
+
+.sidebar h2 {
+  background-color: red;
+  border: 2px solid pink;
+  border-radius: 10px;
+}
+
+#contacts {
+  display: flex;
+  flex-direction: row;
+}
+.connections img{
+    border: 2px solid black;
+    border-radius: 5px;
+}
+#contacts div {
+  background-color: red;
+  border: 2px solid pink;
+  border-radius: 10px;
+  align-items: center;
+  gap: 5px 5px;
+}
+
+#profileImage {
   width: 250px;
-  position: relative;
-  left: 0;
+  border: 1px solid black;
+  border-radius: 5px;
+}
+
+.link {
+  width: 45px;
+}
+
+.projects img {
+  width: 100px;
 }
 
 .textDiv {
-  justify-items:center;
+  justify-items: center;
   align-self: center;
   justify-self: center;
-  position: fixed;
 }
 
-main{
-  border: thick solid aquamarine;
+.projects{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+.project{
+    border: 2px solid black;
+    border-radius: 5px;
 }

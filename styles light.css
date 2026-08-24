@@ -1,3 +1,82 @@
-.modeSwitcher{ width: 85px; position: fixed; bottom:0; left:0; margin:5px;}
+.modeSwitcher {
+  width: 85px;
+  position: fixed;
+  top: 0;
+  right: 0;
+  margin: 5px;
+}
+html{
+    background-color: aqua;
+}
+body {
+  display: flex;
+  flex-direction: row;
+  font-family: sans-serif;
+  border-radius: 2px solid black;
+  box-shadow: 5px;
+  max-width: 100px;
+}
 
-body{position: relative; display: flex;}
+.sidebar {
+  display: flex;
+  border: 10px soild black;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+main {
+  border: 2px solid black;
+}
+
+.sidebar h2 {
+  background-color: red;
+  border: 2px solid pink;
+  border-radius: 10px;
+}
+
+#contacts {
+  display: flex;
+  flex-direction: row;
+}
+.connections img{
+    border: 2px solid black;
+    border-radius: 5px;
+}
+#contacts div {
+  background-color: red;
+  border: 2px solid pink;
+  border-radius: 10px;
+  align-items: center;
+  gap: 5px 5px;
+}
+
+#profileImage {
+  width: 250px;
+  border: 1px solid black;
+  border-radius: 5px;
+}
+
+.link {
+  width: 45px;
+}
+
+.projects img {
+  width: 100px;
+}
+
+.textDiv {
+  justify-items: center;
+  align-self: center;
+  justify-self: center;
+}
+
+.projects{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+.project{
+    border: 2px solid black;
+    border-radius: 5px;
+}
