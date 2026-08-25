@@ -3,8 +3,8 @@
   --color-border: #2a3a4f;
   --color-accent: #6366f1;
   --color-bg: #031427;
-  --font-color: #f5f5fa;
-  --color-background-accent:#0b1c30;
+  --color-heading: #f5f5fa;
+  --color-surface: #0b1c30;
 }
 
 .modeSwitcher {
@@ -22,14 +22,10 @@
 html {
   background-color: var(--color-bg);
 }
-h1 {
-  color: var(--font-color);
-}
-h2 {
-  color: var(--font-color);
-}
+h1,
+h2,
 h3 {
-  color: var(--font-color);
+  color: var(--color-heading);
 }
 body {
   color: #c4c6d4;
@@ -38,7 +34,7 @@ body {
   font-family: sans-serif;
   border: 2px solid var(--color-accent);
   border-radius: 5px;
-  background-color: var(--color-background-accent);
+  background-color: var(--color-surface);
 }
 hr {
   border-color: var(--color-border);
@@ -49,22 +45,22 @@ hr {
   flex-direction: column;
   justify-content: start;
   align-items: center;
-  padding: 10px 10px 10px 10px;
+  padding: 10px;
   background-color: var(--color-bg);
 }
 main {
   border: 2px solid var(--color-border);
 }
-main h3 {
-  color: var(--color-accent);
-}
+
 .sidebar h2 {
+  padding: 5px;
   color: var(--color-accent);
   background-color: var(--color-border);
   border: 2px solid var(--color-accent);
   border-radius: 10px;
 }
 .section-label {
+  color: var(--color-accent);
   padding-left: 10px;
   display: flex;
   align-items: center;
@@ -78,22 +74,28 @@ main h3 {
   flex-wrap: wrap;
   padding-left: 10px;
 }
-.connections img {
+
+.connections {
+  display: flex;
+  gap: 10px;
+}
+.connections a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 5px;
   border: 2px solid var(--color-border);
   border-radius: 5px;
 }
 
-.connections a {
-  padding: 5px;
-}
-
-#contacts div {
+#contacts .contact-item {
   display: flex;
   background-color: var(--color-border);
   border: 2px solid var(--color-accent);
   border-radius: 10px;
   align-items: center;
   gap: 5px 5px;
+  padding: 5px;
 }
 
 #profileImage {
@@ -113,12 +115,6 @@ main h3 {
   border-radius: 5px 5px 0 0;
 }
 
-.textDiv {
-  justify-items: center;
-  align-self: center;
-  justify-self: center;
-}
-
 .projects {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -134,7 +130,7 @@ main h3 {
 }
 .project h4,
 .project article {
-  padding: 0 16px;
+  padding: 0px 16px;
 }
 
 .project h4 {
