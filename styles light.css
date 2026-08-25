@@ -1,50 +1,95 @@
+:root {
+  --mode: dark;
+  --color-border: #2a3a4f;
+  --color-accent: #6366f1;
+  --color-bg: #031427;
+  --font-color: #f5f5fa;
+}
+
 .modeSwitcher {
   width: 85px;
   position: fixed;
-  top: 0;
-  right: 0;
+  bottom: 0;
+  left: 0;
   margin: 5px;
 }
-html{
-    background-color: aqua;
+
+.about-me {
+  max-width: 1800px;
+  padding: 5px 5px 5px 15px;
+}
+html {
+  background-color: var(--color-bg);
+}
+h1 {
+  color: var(--font-color);
+}
+h2 {
+  color: var(--font-color);
+}
+h3 {
+  color: var(--font-color);
 }
 body {
+  color: #c4c6d4;
   display: flex;
   flex-direction: row;
   font-family: sans-serif;
-  border-radius: 2px solid black;
-  box-shadow: 5px;
-  max-width: 100px;
+  border: 2px solid var(--color-accent);
+  border-radius: 5px;
+  box-shadow: 10px 10px 10px 10px;
+  background-color: #0b1c30;
 }
-
+hr {
+  border-color: #2a3a4f;
+}
 .sidebar {
   display: flex;
-  border: 10px soild black;
+  border: 2px solid var(--color-border);
   flex-direction: column;
-  justify-content: center;
+  justify-content: start;
   align-items: center;
+  padding: 10px 10px 10px 10px;
 }
 main {
-  border: 2px solid black;
+  border: 2px solid var(--color-border);
 }
-
+main h3 {
+  color: var(--color-accent);
+}
 .sidebar h2 {
-  background-color: red;
-  border: 2px solid pink;
+  color: var(--color-accent);
+  background-color: #2a3a4f;
+  border: 2px solid var(--color-accent);
   border-radius: 10px;
+}
+.section-label {
+  padding-left: 10px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
 }
 
 #contacts {
   display: flex;
   flex-direction: row;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding-left: 10px;
 }
-.connections img{
-    border: 2px solid black;
-    border-radius: 5px;
+.connections img {
+  border: 2px solid var(--color-border);
+  border-radius: 5px;
 }
+
+.connections a {
+  padding: 5px;
+}
+
 #contacts div {
-  background-color: red;
-  border: 2px solid pink;
+  display: flex;
+  background-color: #2a3a4f;
+  border: 2px solid var(--color-accent);
   border-radius: 10px;
   align-items: center;
   gap: 5px 5px;
@@ -52,7 +97,7 @@ main {
 
 #profileImage {
   width: 250px;
-  border: 1px solid black;
+  border: 1px solid var(--color-accent);
   border-radius: 5px;
 }
 
@@ -61,7 +106,10 @@ main {
 }
 
 .projects img {
-  width: 100px;
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 5px 5px 0 0;
 }
 
 .textDiv {
@@ -70,13 +118,27 @@ main {
   justify-self: center;
 }
 
-.projects{
-    display: flex;
-    flex-direction: row;
-    flex-wrap: wrap;
+.projects {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
 }
 
-.project{
-    border: 2px solid black;
-    border-radius: 5px;
+.project {
+  background-color: #0b1c30;
+  border: 2px solid var(--color-border);
+  border-radius: 5px;
+  overflow: hidden;
+  margin: 0px 10px;
+}
+.project h4,
+.project article {
+  padding: 0 16px;
+}
+
+.project h4 {
+  padding-top: 12px;
+}
+.project article {
+  padding-bottom: 16px;
 }
